@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="craft.css">
+    <title>Golden Roots crafts</title>
+</head>
+<body>
+    <header class="hero">
+     <h1>Golden Roots Crafts</h1>
+     <p>Handmade baskets,beads and sea butter from Ghana</p>
+     <a class="btn" href="#order">Place an order</a>
+        
+    </header>
+    <main>
+        <section id="product"></section>
+        <h2>Our Products</h2>
+        <div class="Cards">
+            <article class="card">
+                <img src="busket.jpg" alt="Woven straw basket with leather handle">
+                <h3>Bolga basket</h3>
+                <p>woven by hand in bolgatanga with elephant grass</p>
+                <span class="price">GH&#8373; 180</span>
+            </article>
+            <article class="card">
+                <img src="beads.jpg" alt="Bracelet of colorful round glass breads">
+                <h3>Krobo Bead Bracelet</h3>
+                <p>Recycled glass beads made to order.</p>
+                <span class="price">GH&#8373; 45</span>
+            </article>
+            <article class="card">
+                <img src="shea.jpg" alt="Jar of shea butter beside two shea nuts">
+                <h3>Shea Butter</h3>
+                <p>pure, unrefined shea butter in 250 g jar. </p>
+                <span class="price">GH&#8373; 35</span>
+            </article>
+             <article class="card">
+                <img src="kente.jpg" alt="Authentic kente from bonwire">
+                <h3>Kente</h3>
+                <p>Authentic kente from bonwire.</p>
+                <span class="price">GH&#8373; 120</span>
+             </article>
+              <article class="card">
+                <img src="kente.jpg" alt="Authentic kente from bonwire">
+                <h3>Kente</h3>
+                <p>Authentic kente from bonwire.</p>
+                <span class="price">GH&#8373; 120</span>    
+        </div>
+        <section id="order">
+            <h2>Place an order</h2>
+            <form class="form-card">
+                <div class="field">
+                    <label for="fullname">Full name</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="field">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" placeholder="0240000000" pattern="0[0-9]{9}" title="Enter 10 digits starting from 0" required>
+                </div>
+                <div class="field">
+                    <label for="product">Product</label>
+                    <select id="product" name="product" required>
+                        <option value="">Choose a product</option>
+                        <option value="basket">Bolga basket</option>
+                        <option value="bracelet">Krobo Beads Bracelet</option>
+                        <option value="shea">Shea Butter</option>
+                        <option value="kente">kente</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" name="quantity" min="1" max="10" value="1" required>
+                </div>
+                <fieldset>
+                    <legend>Delivery</legend>
+                    <label class="option">
+                        <input type="radio" name="delivery" value="pickup" required>Pickup at the shop
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="delivery" value="accra">Deliver in Accra
+                    </label>
+                </fieldset>
+                <div class="field">
+                    <label for="notes">Delivery address or notes</label>
+                    <textarea id="notes" name="notes" rows="3"></textarea>
+                </div>
+                <button class="btn" type="submit">Place my order</button>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>Golden Roots crsfts craftshop . osu,Accra. Open Monday to Sunday</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            background-color: #eef1f6;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        h2{
+            text-align:center ;
+            font-family: Arial, Helvetica, sans-serif;
+            color:rgb(2, 7, 102);
+        }
+        .container{
+            width: 100%;
+            max-width: 480px;
+            padding: 32px;
+            background-color: white;
+            border-radius: 5px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.14 );
+        }
+        .content{
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            margin-bottom: 16px;
+       
+        }
+        .cat{
+            font-family: Arial, Helvetica, sans-serif;
+            gap:100px;
+            background-color: rgb(247, 247, 247);
+            font-weight:bold ;
+            color: rgb(70, 122, 167);
+            padding: 5px;
+            border-radius: 6px;
+            box-shadow:  0 8px 24px rgba(0,0,0,0.14 ) ;
+   
+        }
+        .w1{
+            color:rgb(70, 70, 254);
+        } 
+        .w2{
+            color:green;
+        }
+        .w3{
+            color:orangered;
+        }
+        .w4{
+            color:red;
+        }
+        #num1 , #num2{
+            height: 48px;
+            padding: 0 12px;
+            font-size: 18px;
+            box-sizing: border-box;
+        }
+        #end{font-weight: bold;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(219, 213, 206);
+            max-width: 80%;
+            color: #0f5b56;
+            border-radius: 6px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        .result-box {
+            margin-top: 15px;
+            padding: 15px;
+            background-color: #f1f8f4;
+            border-radius: 10px;
+            text-align: center;
+    }
+
+        .result-box h3 {
+            color: #555;
+            font-size: 18px;
+        }
+
+        .result-box h2 {
+            font-size: 30px;
+            margin: 10px 0;
+            color: #222;
+        }
+
+        .result-box p {
+            font-size: 18px;
+            font-weight: bold;
+    }
+        .buttons {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        margin-top: 25px;
+        width: 100%;
+    }
+
+       #btn, #reset {
+        width: 140px;
+        height: 45px;
+        border: none;
+        margin: 0;
+        display: inline-block;
+        box-sizing: border-box;
+}
+
+       #btn {
+        background-color: #3498db;
+        color: white;
+        }
+
+        #reset {
+        background-color: #dc3545;
+            color: white;
+        }
+
+        #btn:hover {
+            background-color: #217dbb;
+        }
+
+        #reset:hover {
+            background-color: #b02a37;
+        }
+ }
+
+    </style>
+</head>
+<body>
+   
+    <div class="container">
+         <h2>BMI CALCULATOR</h2>
+        <div class="content">
+            <input type="number" id="num1" placeholder="Enter height in meters">
+            <br>
+            <input type="number" id="num2" placeholder="Enter weight in kg">  
+            <br>
+        </div>
+        <div class="buttons"> 
+         <input type="button" id="btn" value="calculate">
+         <input type="button" id="reset" value="Reset"> 
+        </div>
+          <br>
+          <p id="end"><strong>Result:</strong></p>
+        <div class="cat">
+            <p><span class="w1"><strong>Underweight:</strong> Below 18.5kg/m<sup>2</sup></span></p>
+            <p><span class="w2"><strong>Healthy Weight:</strong> 18.5kg/m<sup>2</sup> to 24.9kg/m<sup>2</sup></span></p>
+            <p><span class="w3"><strong>Overweight:</strong> 25.0kg/m<sup>2</sup> to 29.9kg/m<sup>2</sup></span></p>
+            <p><span class="w4"><strong>Obesity:</strong> 30.0kg/m<sup>2</sup> or higher</span></p>   
+    </div> 
+    <script>
+        const ans = document.getElementById("btn");
+        ans.addEventListener("click",function(){
+            let num1 = document.getElementById("num1").value;
+            let num2 = document.getElementById("num2").value;
+            let bmi =  parseFloat(num2/(num1*num1));
+            
+            let cate, cls;
+            if(bmi<18.5){
+                cate="Underweight"; cls="w1";
+            }
+            else if(bmi<25){
+                cate="Healthy Weight"; cls="w2";
+            }
+            else if(bmi<30){
+                cate="Overweight"; cls="w3"
+             
+            }
+            else{
+                cate="Obesity"; cls="w4";
+                
+            }
+        document.getElementById("end").innerHTML =
+        "<div class='result-box'>" +
+        "<h3>Your BMI Result</h3>" +
+        "<h2>" + bmi.toFixed(1) + " kg/m²</h2>" +
+        "<p class='" + cls + "'>" + cate + "</p>" +
+        "</div>";
+        const resetBtn = document.getElementById("reset");
+
+        resetBtn.addEventListener("click", function() {
+
+            document.getElementById("num1").value = "";
+            document.getElementById("num2").value = "";
+
+            document.getElementById("end").innerHTML = "";
+
+});
+        });
+    </script>  
+</body>
+</html>

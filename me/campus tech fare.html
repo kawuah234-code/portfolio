@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus tech fare</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0;
+            background-color:#f5f7fa ;
+            color: #333;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        section{
+            padding: 48px 20px;
+        }
+        h2{
+            margin: 0 0 24px;
+            color: #002060;
+            text-align: center;
+        }
+        .hero{
+            padding: 72px 20px;
+            background-color: #002060;
+            color: #f5f7fa;
+            text-align: center;
+        }
+        .hero h1{
+            margin: 0 0 12px;
+            font-size: 48px;
+        }
+        .hero p{
+            margin: 0 0 20px;
+        }
+        .btn{
+            display: inline-block;
+            border: none;
+            border-radius: 6px;
+            background-color: #f2c14e;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+            padding: 14px 28px;
+        }
+        .btn:hover{
+            background-color: #d4a017;
+        }
+        .cards{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .card{
+            flex:1 1 260px;
+        }
+        .card{
+            padding: 24px;
+            background-color: #fff;
+            border-top: 6px solid #002060;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,20);
+            transition: transform 0.3s ease;
+        }
+        .card:hover{
+            transform: translateY(-8px) ;
+        }
+        .card h3{
+            margin: 0 0 8px;
+            color: #002060;
+        }
+        .seats{
+            font-weight: bold;
+            color: #8a6500;
+        }
+        .form-card{
+            max-width: 520px;
+            margin: 0 auto;
+            padding: 32px;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,15);
+        }
+        .field{
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-bottom: 16px;
+        }
+        label, legend{
+            font-weight: bold;
+        }
+        fieldset{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin: 0 0 16px;
+            padding: 0;
+            border: none;
+        }
+        legend{
+            margin-bottom: 16px;
+            padding: 0;
+        }
+        .option{
+         gap: 16px;
+         align-items:center ;
+        }
+        input:not([typ="radio"]),select
+        textarea{
+            padding: 10px 12px;
+            border: 1px solid #bbb;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 16px;
+        }
+        .form-card .btn{
+            width:100%;
+        }
+        .footer{
+            padding: 48px 20px;
+            background-color: #002060;
+            color: #fff;
+            text-align: center;
+        }
+        @media(max-width:600px){
+            .hero{
+                padding: 48px 28px;
+            }
+            .hero h1{
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <h1>Campus Tech Fare</h1>
+    <p>Workshops, live demos and networking in one day.</p>
+    <a class="btn" href="#signup">Reserve a seat</a>
+    </header>
+        <main>
+            <section id="workshop">
+                <h2>Choose a Workshop</h2>
+    <div class="cards">
+        <article class="card">
+            <h3>Web design</h3>
+            <p>Build and polish your first responsive page.</p>
+            <span class="seats">30 Seats</span>
+        </article>
+        <article class="card">
+            <h3>Mobile app</h3>
+            <p>Build a simple app and run it on your phone.</p>
+            <span class="seats">25 seats</span>
+        </article>
+        <article class="card">
+            <h3>Cyber securiity</h3>
+            <p>Learn how to sport and stop common attacks</p>
+            <span class="seats">20 seats</span> 
+        </article>
+    </div>
+            </section>
+            <section id="signup">
+                 <h2>Reserve your seat</h2>
+    <form class="form-card">
+        <div class="field">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" required>
+        </div>
+        <div class="field">
+            <label for="email">Student email</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="number" id="phone" name="phone" placeholder="0240000000" parttern="0[0-9]{9}" title="Enter 10 digits startig with 0" required>
+        </div>
+        
+        <div class="field">
+            <label for="workshop">Workshop</label>
+            <select id="workshop" name="workshop" required>
+                <option value="">Choose a workshop</option>
+                <option value="web">Web design</option>
+                <option value="mobile">Mobile Apps</option>
+                <option value="cyber">Cyber Security</option>
+            </select>
+            <fieldset>
+                <legend>Level</legend>
+                <label class="option"><input type="radio" name="level" value="100">100<label>
+                <label class="option"><input type="radio" name="level" value="200">200</label>
+                <label class="option"><input type="radio" name="level" value="300">300</label>
+                <label class="option"><input type="radio" name="level" value="400">400</label>
+            </fieldset>
+            <div class="field">
+                    <label for="reason">Why do you want to attend</label>
+                    <textarea id="reason" name="reason" rows="3"></textarea>
+                </div>
+                <button class="btn" type="submit">Reserve my seat</button>
+    </form>
+            </section>
+        </main>
+        <footer class="footer">
+            <p>Organized by the computing students' association</p>
+        </footer>    
+        </div>
+
+   
+
+</body>
+</html>

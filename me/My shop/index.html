@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXLINK - The future of connectivity</title>
+    <meta name="description" content="Thougtfully made made homeware for the kitchen, living room, bathroom, and garden">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="logo">NEX<span>LINK</span></a>
+            <button class="nav-toogle" aria-label="Toggle menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="shop.html">shop</a>
+                <a href="#about">About</a>
+            </nav>
+            <button class="cart-btn" data-cart-open aria-label="open cart">
+                Cart<span class="badge" data-cart-count>0</span>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">HOME, OFFICE & RACK READY</p>
+                    <h1>Smarter networks start with better hardware.</h1>
+                    <p class="lead">Quality cabling, switching, and accessories designed for homes, growing offices, and demanding deployments.</p>
+                    <div class="hero-actions">
+                        <a href="shop.html" class="btn">Shop the collection</a>
+                        <a href="#featured" class="btn btn-ghost">See best sellers</a>
+                    </div>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="blob b1">
+                        <img src="images/log.png" alt="NEXLINK logo">
+                    </div>
+                  
+                </div>
+            </div>
+        </section>
+        <section class="perks">
+            <div class="container perks-grid">
+                <div><strong>30-day returns</strong><span>No questions asked</span></div>
+            <div><strong>Made to last</strong><span>Quality equipments for good connectivity</span></div>
+            </div>
+        </section>
+        <setion class="section" id="featured">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Bestsellers</h2>
+                    <a href="shop.html" class="link">View all</a>
+                </div>
+                <div class="grid" id="featured-grid"></div>
+            </div>
+        </setion>
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Shop by room</h2>
+                </div>
+                <div class="category-grid" id="category-grid">
+                
+                </div>
+            </div>
+        </section>  
+        <section class="section" id="about">
+            <div class="container about">
+                <h2>About us</h2>
+                <p>
+
+                    At NEXLINKS, we believe that reliable connectivity is the foundation of a connected world.
+
+                    We are focused on providing quality networking equipment and technology solutions that help individuals, businesses and organisations stay connected. Our product range includes networking cables, routers, switches, access points and other essential networking accessories.
+
+                    Our goal is to make reliable technology more accessible by offering quality products, dependable service and solutions that meet the evolving needs of our customers.
+
+                    Whether you are setting up a home network, building an office infrastructure or expanding an existing network, NEXLINKS is committed to helping you stay connected.
+
+                    NEXLINK – Connecting You to Possibilities.  </p>
+                    <h3><strong>Phone:0530163316</strong></h3>
+                    <h3><strong>Email:nexlink20@gmal.com</strong></h3>
+                     <h3><strong>Location: Accra, Ghana</strong></h3>
+                    
+
+
+            </div>
+        </section>   
+    </main>  
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span>NEXLINK. All rights reserved.</p>
+        </div>
+    </footer>  
+    
+    <div class="overlay" data-cart-close></div>
+    <aside class="cart" id="cart" aria-hidden="true" aria-label="shopping cart">
+        <div class="cart-head">
+            <h2>Your cart</h2>
+            <button class="icon-btn" data-cart-close aria-label="Close cart">x</button>
+        </div>
+        <ul class="cart-items" id="cart-items"></ul>
+        <div class="cart-foot">
+            <div class="cart-total"><span>Total</span><strong id="cart-total">0.00</strong></div>
+            <button class="btn btn-block" data-checkout>Checkout</button>
+        </div>
+    </aside>
+     <script src="js/products.js"></script>
+    <script src="js/cart.js"></script> 
+    <script src="js/home.js"></script>          
+</body>
+</html>
